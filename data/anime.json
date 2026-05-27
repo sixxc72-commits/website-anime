@@ -1,0 +1,436 @@
+{
+  "anime": [
+    {
+      "id": "1",
+      "slug": "naruto-shippuden",
+      "title": "Naruto Shippuden",
+      "title_japanese": "ナルト疾風伝",
+      "description": "Naruto Uzumaki kembali ke desa Konoha setelah dua tahun latihan dengan Jiraiya. Ia bersedia untuk mencari Sasuke dan menyelamatkan dunia dari kejahatan.",
+      "banner": "/banners/naruto-banner.jpg",
+      "thumbnail": "/thumbnails/naruto-poster.jpg",
+      "genres": ["Action", "Adventure", "Fantasy", "Martial Arts"],
+      "rating": 9.2,
+      "status": "Completed",
+      "releaseYear": 2007,
+      "totalEpisodes": 500,
+      "duration": 23,
+      "studio": "Studio Pierrot",
+      "tags": ["Ninja", "Shonen", "Battle", "Power"],
+      "isTrending": true,
+      "isPopular": true,
+      "isNew": false,
+      "episodes": [
+        {
+          "id": "1",
+          "episodeNumber": 1,
+          "title": "Homecoming",
+          "description": "Naruto kembali ke Konoha setelah dua tahun pelatihan",
+          "video": "/videos/naruto/episode-1.mp4",
+          "duration": 1430,
+          "thumbnail": "/thumbnails/naruto-ep1.jpg",
+          "airDate": "2007-02-15"
+        },
+        {
+          "id": "2",
+          "episodeNumber": 2,
+          "title": "The Akatsuki Makes Its Move",
+          "description": "Organisasi Akatsuki mulai bergerak",
+          "video": "/videos/naruto/episode-2.mp4",
+          "duration": 1430,
+          "thumbnail": "/thumbnails/naruto-ep2.jpg",
+          "airDate": "2007-02-22"
+        },
+        {
+          "id": "3",
+          "episodeNumber": 3,
+          "title": "The Results of Training",
+          "description": "Hasil latihan Naruto terungkap",
+          "video": "/videos/naruto/episode-3.mp4",
+          "duration": 1430,
+          "thumbnail": "/thumbnails/naruto-ep3.jpg",
+          "airDate": "2007-03-01"
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "slug": "one-piece",
+      "title": "One Piece",
+      "title_japanese": "ワンピース",
+      "description": "Monkey D. Luffy dan krunya berlayar mencari harta karun legendaris One Piece untuk menjadi Raja Bajak Laut.",
+      "banner": "/banners/onepiece-banner.jpg",
+      "thumbnail": "/thumbnails/onepiece-poster.jpg",
+      "genres": ["Action", "Adventure", "Comedy", "Fantasy"],
+      "rating": 9.5,
+      "status": "Ongoing",
+      "releaseYear": 1999,
+      "totalEpisodes": 1100,
+      "duration": 24,
+      "studio": "Toei Animation",
+      "tags": ["Pirates", "Shonen", "Adventure", "Power"],
+      "isTrending": true,
+      "isPopular": true,
+      "isNew": true,
+      "episodes": [
+        {
+          "id": "1",
+          "episodeNumber": 1,
+          "title": "I'm Luffy! The Man Who's Gonna Be King of the Pirates!",
+          "description": "Luffy memulai petualangannya",
+          "video": "/videos/onepiece/episode-1.mp4",
+          "duration": 1440,
+          "thumbnail": "/thumbnails/onepiece-ep1.jpg",
+          "airDate": "1999-10-20"
+        },
+        {
+          "id": "2",
+          "episodeNumber": 2,
+          "title": "Enter the Great Swordsman! Pirate Hunter Roronoa Zoro",
+          "description": "Luffy bertemu Zoro",
+          "video": "/videos/onepiece/episode-2.mp4",
+          "duration": 1440,
+          "thumbnail": "/thumbnails/onepiece-ep2.jpg",
+          "airDate": "1999-10-27"
+        },
+        {
+          "id": "3",
+          "episodeNumber": 3,
+          "title": "Morgan versus Luffy! Who's the Mysterious Pretty Girl?",
+          "description": "Konflik dengan Kapten Morgan",
+          "video": "/videos/onepiece/episode-3.mp4",
+          "duration": 1440,
+          "thumbnail": "/thumbnails/onepiece-ep3.jpg",
+          "airDate": "1999-11-03"
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "slug": "attack-on-titan",
+      "title": "Attack on Titan",
+      "title_japanese": "進撃の巨人",
+      "description": "Eren Yeager bergabung dengan Survey Corps untuk membalas dendam setelah Titan menghancurkan kampung halamannya.",
+      "banner": "/banners/aot-banner.jpg",
+      "thumbnail": "/thumbnails/aot-poster.jpg",
+      "genres": ["Action", "Drama", "Fantasy", "Mystery"],
+      "rating": 9.4,
+      "status": "Completed",
+      "releaseYear": 2013,
+      "totalEpisodes": 87,
+      "duration": 24,
+      "studio": "MAPPA",
+      "tags": ["Titans", "Action", "Dark", "Survival"],
+      "isTrending": true,
+      "isPopular": true,
+      "isNew": false,
+      "episodes": [
+        {
+          "id": "1",
+          "episodeNumber": 1,
+          "title": "To You, 2000 Years in the Future",
+          "description": "Serangan Titan pertama",
+          "video": "/videos/aot/episode-1.mp4",
+          "duration": 1440,
+          "thumbnail": "/thumbnails/aot-ep1.jpg",
+          "airDate": "2013-04-07"
+        },
+        {
+          "id": "2",
+          "episodeNumber": 2,
+          "title": "That Day: The Fall of Shiganshina (Part 2)",
+          "description": "Kehancuran Shiganshina",
+          "video": "/videos/aot/episode-2.mp4",
+          "duration": 1440,
+          "thumbnail": "/thumbnails/aot-ep2.jpg",
+          "airDate": "2013-04-14"
+        },
+        {
+          "id": "3",
+          "episodeNumber": 3,
+          "title": "A Dim Light Amid Despair: Humanity's Comeback",
+          "description": "Balas dendam manusia",
+          "video": "/videos/aot/episode-3.mp4",
+          "duration": 1440,
+          "thumbnail": "/thumbnails/aot-ep3.jpg",
+          "airDate": "2013-04-21"
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "slug": "demon-slayer",
+      "title": "Demon Slayer: Kimetsu no Yaiba",
+      "title_japanese": "鬼滅の刃",
+      "description": "Tanjiro Kamado menjadi pemburu iblis untuk menyelamatkan adiknya yang berubah menjadi iblis.",
+      "banner": "/banners/demonslayer-banner.jpg",
+      "thumbnail": "/thumbnails/demonslayer-poster.jpg",
+      "genres": ["Action", "Adventure", "Fantasy", "Drama"],
+      "rating": 9.1,
+      "status": "Ongoing",
+      "releaseYear": 2019,
+      "totalEpisodes": 55,
+      "duration": 24,
+      "studio": "ufotable",
+      "tags": ["Demons", "Action", "Dark", "Family"],
+      "isTrending": true,
+      "isPopular": true,
+      "isNew": true,
+      "episodes": [
+        {
+          "id": "1",
+          "episodeNumber": 1,
+          "title": "Cruelty",
+          "description": "Tragedi menimpa keluarga Kamado",
+          "video": "/videos/demonslayer/episode-1.mp4",
+          "duration": 1440,
+          "thumbnail": "/thumbnails/demonslayer-ep1.jpg",
+          "airDate": "2019-04-06"
+        },
+        {
+          "id": "2",
+          "episodeNumber": 2,
+          "title": "Trainer Sakonji Urokodaki",
+          "description": "Tanjiro mulai pelatihan",
+          "video": "/videos/demonslayer/episode-2.mp4",
+          "duration": 1440,
+          "thumbnail": "/thumbnails/demonslayer-ep2.jpg",
+          "airDate": "2019-04-13"
+        },
+        {
+          "id": "3",
+          "episodeNumber": 3,
+          "title": "Sabito and Makomo",
+          "description": "Pelatihan lebih lanjut",
+          "video": "/videos/demonslayer/episode-3.mp4",
+          "duration": 1440,
+          "thumbnail": "/thumbnails/demonslayer-ep3.jpg",
+          "airDate": "2019-04-20"
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "slug": "jujutsu-kaisen",
+      "title": "Jujutsu Kaisen",
+      "title_japanese": "呪術廻戦",
+      "description": "Yuji Itadori menelan jari terkutuk Ryomen Sukuna dan bergabung dengan institusi Jujutsu untuk mengumpulkan semua jari.",
+      "banner": "/thumbnails/jjk-poster.jpg",
+      "thumbnail": "/thumbnails/jjk-poster.jpg",
+      "genres": ["Action", "Fantasy", "Horror", "Supernatural"],
+      "rating": 9.0,
+      "status": "Ongoing",
+      "releaseYear": 2020,
+      "totalEpisodes": 48,
+      "duration": 24,
+      "studio": "MAPPA",
+      "tags": ["Curses", "Action", "Dark", "Supernatural"],
+      "isTrending": true,
+      "isPopular": false,
+      "isNew": true,
+      "episodes": [
+        {
+          "id": "1",
+          "episodeNumber": 1,
+          "title": "Ryomen Sukuna",
+          "description": "Yuji menelan jari terkutuk",
+          "video": "/videos/jjk/episode-1.mp4",
+          "duration": 1440,
+          "thumbnail": "/thumbnails/jjk-ep1.jpg",
+          "airDate": "2020-10-03"
+        },
+        {
+          "id": "2",
+          "episodeNumber": 2,
+          "title": "For Myself",
+          "description": "Yuji bertemu Gojo",
+          "video": "/videos/jjk/episode-2.mp4",
+          "duration": 1440,
+          "thumbnail": "/thumbnails/jjk-ep2.jpg",
+          "airDate": "2020-10-10"
+        },
+        {
+          "id": "3",
+          "episodeNumber": 3,
+          "title": "Girl of Steel",
+          "description": "Pertarungan pertama Yuji",
+          "video": "/videos/jjk/episode-3.mp4",
+          "duration": 1440,
+          "thumbnail": "/thumbnails/jjk-ep3.jpg",
+          "airDate": "2020-10-17"
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "slug": "my-hero-academia",
+      "title": "My Hero Academia",
+      "title_japanese": "僕のヒーローアカデミア",
+      "description": "Izuku Midoriya, seorang anak tanpa quirk, mewarisi quirk pahlawan terhebat All Might dan mendaftar di sekolah pahlawan.",
+      "banner": "/thumbnails/mha-poster.jpg",
+      "thumbnail": "/thumbnails/mha-poster.jpg",
+      "genres": ["Action", "Comedy", "Fantasy", "School"],
+      "rating": 8.8,
+      "status": "Ongoing",
+      "releaseYear": 2016,
+      "totalEpisodes": 138,
+      "duration": 24,
+      "studio": "Bones",
+      "tags": ["Superhero", "School", "Action", "Comedy"],
+      "isTrending": false,
+      "isPopular": true,
+      "isNew": false,
+      "episodes": [
+        {
+          "id": "1",
+          "episodeNumber": 1,
+          "title": "Izuku Midoriya: The Origin",
+          "description": "Midoriya bertemu All Might",
+          "video": "/videos/mha/episode-1.mp4",
+          "duration": 1440,
+          "thumbnail": "/thumbnails/mha-ep1.jpg",
+          "airDate": "2016-04-03"
+        },
+        {
+          "id": "2",
+          "episodeNumber": 2,
+          "title": "What It Takes to Be a Hero",
+          "description": "Midoriya mendapatkan One For All",
+          "video": "/videos/mha/episode-2.mp4",
+          "duration": 1440,
+          "thumbnail": "/thumbnails/mha-ep2.jpg",
+          "airDate": "2016-04-10"
+        },
+        {
+          "id": "3",
+          "episodeNumber": 3",
+          "title": "Roaring Muscles",
+          "description": "Ujian masuk sekolah",
+          "video": "/videos/mha/episode-3.mp4",
+          "duration": 1440,
+          "thumbnail": "/thumbnails/mha-ep3.jpg",
+          "airDate": "2016-04-17"
+        }
+      ]
+    },
+    {
+      "id": "7",
+      "slug": "tokyo-ghoul",
+      "title": "Tokyo Ghoul",
+      "title_japanese": "東京喰種トーキョーグール",
+      "description": "Ken Kaneki menjadi setengah ghoul setelah serangan fatal dan harus belajar hidup di antara dua dunia.",
+      "banner": "/thumbnails/tokyoghoul-poster.jpg",
+      "thumbnail": "/thumbnails/tokyoghoul-poster.jpg",
+      "genres": ["Action", "Drama", "Horror", "Psychological"],
+      "rating": 8.5,
+      "status": "Completed",
+      "releaseYear": 2014,
+      "totalEpisodes": 48,
+      "duration": 24,
+      "studio": "Studio Pierrot",
+      "tags": ["Ghoul", "Action", "Dark", "Psychological"],
+      "isTrending": false,
+      "isPopular": true,
+      "isNew": false,
+      "episodes": [
+        {
+          "id": "1",
+          "episodeNumber": 1,
+          "title": "Tragedy",
+          "description": "Ken Kaneki berubah menjadi ghoul",
+          "video": "/videos/tokyoghoul/episode-1.mp4",
+          "duration": 1440,
+          "thumbnail": "/thumbnails/tokyoghoul-ep1.jpg",
+          "airDate": "2014-07-04"
+        },
+        {
+          "id": "2",
+          "episodeNumber": 2,
+          "title": "Incubation",
+          "description": "Kaneki beradaptasi dengan kehidupan baru",
+          "video": "/videos/tokyoghoul/episode-2.mp4",
+          "duration": 1440,
+          "thumbnail": "/thumbnails/tokyoghoul-ep2.jpg",
+          "airDate": "2014-07-11"
+        },
+        {
+          "id": "3",
+          "episodeNumber": 3,
+          "title": "Dove",
+          "description": "Penyelidikan CCG",
+          "video": "/videos/tokyoghoul/episode-3.mp4",
+          "duration": 1440,
+          "thumbnail": "/thumbnails/tokyoghoul-ep3.jpg",
+          "airDate": "2014-07-18"
+        }
+      ]
+    },
+    {
+      "id": "8",
+      "slug": "death-note",
+      "title": "Death Note",
+      "title_japanese": "デスノート",
+      "description": "Light Yagami menemukan buku catatan yang bisa membunuh siapa saja yang namanya ditulis di dalamnya.",
+      "banner": "/thumbnails/deathnote-poster.jpg",
+      "thumbnail": "/thumbnails/deathnote-poster.jpg",
+      "genres": ["Mystery", "Psychological", "Thriller", "Supernatural"],
+      "rating": 9.3,
+      "status": "Completed",
+      "releaseYear": 2006,
+      "totalEpisodes": 37,
+      "duration": 24,
+      "studio": "Madhouse",
+      "tags": ["Psychological", "Thriller", "Mystery", "Dark"],
+      "isTrending": false,
+      "isPopular": true,
+      "isNew": false,
+      "episodes": [
+        {
+          "id": "1",
+          "episodeNumber": 1,
+          "title": "Rebirth",
+          "description": "Light menemukan Death Note",
+          "video": "/videos/deathnote/episode-1.mp4",
+          "duration": 1440,
+          "thumbnail": "/thumbnails/deathnote-ep1.jpg",
+          "airDate": "2006-10-04"
+        },
+        {
+          "id": "2",
+          "episodeNumber": 2,
+          "title": "Confrontation",
+          "description": "L mulai menyelidiki",
+          "video": "/videos/deathnote/episode-2.mp4",
+          "duration": 1440,
+          "thumbnail": "/thumbnails/deathnote-ep2.jpg",
+          "airDate": "2006-10-11"
+        },
+        {
+          "id": "3",
+          "episodeNumber": 3,
+          "title": "Dealings",
+          "description": "Light bertemu Ryuk",
+          "video": "/videos/deathnote/episode-3.mp4",
+          "duration": 1440,
+          "thumbnail": "/thumbnails/deathnote-ep3.jpg",
+          "airDate": "2006-10-18"
+        }
+      ]
+    }
+  ],
+  "genres": [
+    {"id": "action", "name": "Action", "icon": "⚔️"},
+    {"id": "adventure", "name": "Adventure", "icon": "🗺️"},
+    {"id": "comedy", "name": "Comedy", "icon": "😂"},
+    {"id": "drama", "name": "Drama", "icon": "🎭"},
+    {"id": "fantasy", "name": "Fantasy", "icon": "🔮"},
+    {"id": "horror", "name": "Horror", "icon": "👻"},
+    {"id": "mystery", "name": "Mystery", "icon": "🔍"},
+    {"id": "psychological", "name": "Psychological", "icon": "🧠"},
+    {"id": "romance", "name": "Romance", "icon": "💕"},
+    {"id": "sci-fi", "name": "Sci-Fi", "icon": "🚀"},
+    {"id": "slice-of-life", "name": "Slice of Life", "icon": "🌸"},
+    {"id": "sports", "name": "Sports", "icon": "⚽"},
+    {"id": "supernatural", "name": "Supernatural", "icon": "✨"},
+    {"id": "thriller", "name": "Thriller", "icon": "😱"}
+  ]
+}
